@@ -27803,9 +27803,12 @@
    "url": "https://www.arabianessence.tv/events/egypt-ah-championship-2026/1082/"
   },
   "1083": {
-   "checked_at": "2026-10-08T05:12:17+00:00",
+   "checked_at": "2026-11-30T12:32:42+00:00",
    "end_date": "2026-05-24",
    "event_id": "1083",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/dutch-arabian-masters-2026/1083/junior-colts-championship-class-jcc/24137/"
+   ],
    "location": "Green Valley Estate - Bruggenseweg 11a",
    "name": "Dutch Arabian Masters 2026",
    "results": [
@@ -28141,7 +28144,7 @@
      "event_url": "https://www.arabianessence.tv/events/dutch-arabian-masters-2026/1083/",
      "horse_name": "ELAMIR SAHIR",
      "horse_number": "108",
-     "horse_url": "https://www.arabianessence.tv/events/dutch-arabian-masters-2026/1083/horses/elamir-sahir/106937/",
+     "horse_url": "https://www.arabianessence.tv/events/dutch-arabian-masters-2026/1083/horses/elamir-sahir/95861/",
      "location": "Green Valley Estate - Bruggenseweg 11a",
      "medal": "silver",
      "result": "Silver Champion",
@@ -29452,9 +29455,12 @@
    "url": "https://www.arabianessence.tv/events/14th-qatar-national-ahs-for-individual-owners-2026/1086/"
   },
   "1087": {
-   "checked_at": "2026-10-06T08:12:20+00:00",
+   "checked_at": "2026-11-30T12:32:37+00:00",
    "end_date": "2026-05-05",
    "event_id": "1087",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/11th-qatar-national-peninsula-ahs-for-individual-owners-2026/1087/junior-colts-championship-class-jcc/24061/"
+   ],
    "location": "Doha - Qatar",
    "name": "11th Qatar National Peninsula AHS for Individual Owners 2026",
    "results": [
@@ -29644,9 +29650,9 @@
      "event_id": "1087",
      "event_name": "11th Qatar National Peninsula AHS for Individual Owners 2026",
      "event_url": "https://www.arabianessence.tv/events/11th-qatar-national-peninsula-ahs-for-individual-owners-2026/1087/",
-     "horse_name": "LD AL FAISAL",
-     "horse_number": "135",
-     "horse_url": "https://www.arabianessence.tv/events/11th-qatar-national-peninsula-ahs-for-individual-owners-2026/1087/horses/ld-al-faisal/90359/",
+     "horse_name": "WAJEED AL SHAQAB",
+     "horse_number": "145",
+     "horse_url": "https://www.arabianessence.tv/events/11th-qatar-national-peninsula-ahs-for-individual-owners-2026/1087/horses/wajeed-al-shaqab/76614/",
      "location": "Doha - Qatar",
      "medal": "silver",
      "result": "Silver Champion",
@@ -29662,9 +29668,9 @@
      "event_id": "1087",
      "event_name": "11th Qatar National Peninsula AHS for Individual Owners 2026",
      "event_url": "https://www.arabianessence.tv/events/11th-qatar-national-peninsula-ahs-for-individual-owners-2026/1087/",
-     "horse_name": "WAJEED AL SHAQAB",
-     "horse_number": "145",
-     "horse_url": "https://www.arabianessence.tv/events/11th-qatar-national-peninsula-ahs-for-individual-owners-2026/1087/horses/wajeed-al-shaqab/76614/",
+     "horse_name": "MAJD AL DOHA",
+     "horse_number": "130",
+     "horse_url": "https://www.arabianessence.tv/events/11th-qatar-national-peninsula-ahs-for-individual-owners-2026/1087/horses/majd-al-doha/93491/",
      "location": "Doha - Qatar",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -36237,9 +36243,12 @@
    "url": "https://www.arabianessence.tv/events/sahf-arabian-horse-show-2026/1105/"
   },
   "1106": {
-   "checked_at": "2026-10-08T05:12:03+00:00",
+   "checked_at": "2026-11-30T12:32:40+00:00",
    "end_date": "2026-07-05",
    "event_id": "1106",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/all-polish-ahc-2026-international-show/1106/junior-colts-championship-class-jcc/24477/"
+   ],
    "location": "Klikowska 304",
    "name": "All Polish AHC 2026 - International Show",
    "results": [
@@ -36449,7 +36458,7 @@
      "event_url": "https://www.arabianessence.tv/events/all-polish-ahc-2026-international-show/1106/",
      "horse_name": "ELAMIR SAHIR",
      "horse_number": "36",
-     "horse_url": "https://www.arabianessence.tv/events/all-polish-ahc-2026-international-show/1106/horses/elamir-sahir/106937/",
+     "horse_url": "https://www.arabianessence.tv/events/all-polish-ahc-2026-international-show/1106/horses/elamir-sahir/95861/",
      "location": "Klikowska 304",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -291996,5 +292005,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-11-30T00:12:28+00:00"
+ "updated_at": "2026-11-30T12:32:42+00:00"
 }
