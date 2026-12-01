@@ -5026,5 +5026,41 @@
   "event_name": "8th Sharjah Kalba Arabian Horse Festival 2026",
   "event_url": "https://www.arabianessence.tv/events/8th-sharjah-kalba-arabian-horse-festival-2026/1151/",
   "start_date": "2026-11-27"
+ },
+ {
+  "detected_at": "2026-12-01T18:12:48+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "K HAJIR",
+  "horse_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/horses/k-hajir/110728/",
+  "championship": "Yearling Colts Championship (Class YCC)",
+  "event_name": "Libyan National Championship 2026",
+  "event_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+  "start_date": "2026-11-30"
+ },
+ {
+  "detected_at": "2026-12-01T18:12:48+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "FADI AL MEJBARI",
+  "horse_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/horses/fadi-al-mejbari/113568/",
+  "championship": "Yearling Colts Championship (Class YCC)",
+  "event_name": "Libyan National Championship 2026",
+  "event_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+  "start_date": "2026-11-30"
+ },
+ {
+  "detected_at": "2026-12-01T18:12:48+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "THUALLAMA ALMUSAWAMA",
+  "horse_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/horses/thuallama-almusawama/113571/",
+  "championship": "Yearling Colts Championship (Class YCC)",
+  "event_name": "Libyan National Championship 2026",
+  "event_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+  "start_date": "2026-11-30"
  }
 ]
