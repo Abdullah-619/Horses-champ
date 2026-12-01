@@ -44846,7 +44846,7 @@
    "url": "https://www.arabianessence.tv/events/aho-breeders-championship-egypt-2017/114/"
   },
   "1140": {
-   "checked_at": "2026-12-01T20:12:12+00:00",
+   "checked_at": "2026-12-01T22:12:29+00:00",
    "end_date": "2026-12-01",
    "event_id": "1140",
    "location": "Tripoli - Libya",
@@ -44864,7 +44864,7 @@
      "location": "Tripoli - Libya",
      "medal": "gold",
      "result": "Gold Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/yearling-colts-championship-class-ycc/25998/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44880,7 +44880,7 @@
      "location": "Tripoli - Libya",
      "medal": "silver",
      "result": "Silver Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/yearling-colts-championship-class-ycc/25998/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44896,7 +44896,7 @@
      "location": "Tripoli - Libya",
      "medal": "bronze",
      "result": "Bronze Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/yearling-colts-championship-class-ycc/25998/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44912,7 +44912,7 @@
      "location": "Tripoli - Libya",
      "medal": "gold",
      "result": "Gold Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/junior-fillies-championship-class-jfc/26004/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44928,7 +44928,7 @@
      "location": "Tripoli - Libya",
      "medal": "silver",
      "result": "Silver Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/junior-fillies-championship-class-jfc/26004/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44944,7 +44944,7 @@
      "location": "Tripoli - Libya",
      "medal": "bronze",
      "result": "Bronze Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/junior-fillies-championship-class-jfc/26004/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44960,7 +44960,7 @@
      "location": "Tripoli - Libya",
      "medal": "gold",
      "result": "Gold Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/junior-colts-championship-class-jcc/26005/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44976,7 +44976,7 @@
      "location": "Tripoli - Libya",
      "medal": "silver",
      "result": "Silver Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/junior-colts-championship-class-jcc/26005/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -44992,7 +44992,7 @@
      "location": "Tripoli - Libya",
      "medal": "bronze",
      "result": "Bronze Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/junior-colts-championship-class-jcc/26005/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -45008,7 +45008,7 @@
      "location": "Tripoli - Libya",
      "medal": "gold",
      "result": "Gold Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/senior-mares-championship-class-smc/26007/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -45024,7 +45024,7 @@
      "location": "Tripoli - Libya",
      "medal": "silver",
      "result": "Silver Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/senior-mares-championship-class-smc/26007/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     },
@@ -45040,7 +45040,55 @@
      "location": "Tripoli - Libya",
      "medal": "bronze",
      "result": "Bronze Champion",
-     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/senior-mares-championship-class-smc/26007/",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+     "start_date": "2026-11-30",
+     "videos": []
+    },
+    {
+     "championship": "Senior Stallions Championship (Class SSC)",
+     "end_date": "2026-12-01",
+     "event_id": "1140",
+     "event_name": "Libyan National Championship 2026",
+     "event_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+     "horse_name": "FERRERO APAL",
+     "horse_number": "63",
+     "horse_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/horses/ferrero-apal/98948/",
+     "location": "Tripoli - Libya",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+     "start_date": "2026-11-30",
+     "videos": []
+    },
+    {
+     "championship": "Senior Stallions Championship (Class SSC)",
+     "end_date": "2026-12-01",
+     "event_id": "1140",
+     "event_name": "Libyan National Championship 2026",
+     "event_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+     "horse_name": "BV LAOS",
+     "horse_number": "65",
+     "horse_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/horses/bv-laos/43618/",
+     "location": "Tripoli - Libya",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+     "start_date": "2026-11-30",
+     "videos": []
+    },
+    {
+     "championship": "Senior Stallions Championship (Class SSC)",
+     "end_date": "2026-12-01",
+     "event_id": "1140",
+     "event_name": "Libyan National Championship 2026",
+     "event_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
+     "horse_name": "FARID ALWAHA J",
+     "horse_number": "64",
+     "horse_url": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/horses/farid-alwaha-j/97608/",
+     "location": "Tripoli - Libya",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/libyan-national-championship-2026/1140/",
      "start_date": "2026-11-30",
      "videos": []
     }
@@ -292198,5 +292246,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-01T20:12:26+00:00"
+ "updated_at": "2026-12-01T22:12:43+00:00"
 }
