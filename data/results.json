@@ -53292,6 +53292,16 @@
    "start_date": "2026-10-08",
    "url": "https://www.arabianessence.tv/events/al-marasem-rabab-ah-championship-2026/1163/"
   },
+  "1164": {
+   "checked_at": "2026-12-04T00:12:05+00:00",
+   "end_date": "2026-12-07",
+   "event_id": "1164",
+   "location": "Doha - Qatar",
+   "name": "29th Qatar National AHS 2026",
+   "results": [],
+   "start_date": "2026-12-04",
+   "url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/"
+  },
   "1165": {
    "checked_at": "2026-10-15T17:37:37+00:00",
    "end_date": "2026-10-15",
@@ -56168,6 +56178,16 @@
    ],
    "start_date": "2026-11-13",
    "url": "https://www.arabianessence.tv/events/2nd-iraq-national-arabians-championship-iaho-2026/1174/"
+  },
+  "1175": {
+   "checked_at": "2026-12-04T00:12:13+00:00",
+   "end_date": "2026-12-07",
+   "event_id": "1175",
+   "location": "Fujairah - United Arab Emirates",
+   "name": "11th Fujairah International AH Championship 2026",
+   "results": [],
+   "start_date": "2026-12-04",
+   "url": "https://www.arabianessence.tv/events/11th-fujairah-international-ah-championship-2026/1175/"
   },
   "1178": {
    "checked_at": "2026-11-21T23:09:43+00:00",
@@ -292276,5 +292296,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-02T20:12:31+00:00"
+ "updated_at": "2026-12-04T00:12:25+00:00"
 }
