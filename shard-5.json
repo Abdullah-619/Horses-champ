@@ -1,0 +1,26 @@
+{
+ "checked": 802,
+ "ok": 800,
+ "failed": [],
+ "missing": [
+  {
+   "horse_id": "106855",
+   "horse": "DANA AL HEIB",
+   "medal": "gold",
+   "event_id": "1099",
+   "event_name": "Milan International Cup 2026",
+   "championship": "Yearling Fillies Championship (Class YFC)",
+   "url": "https://www.arabianessence.tv/events/milan-international-cup-2026/1099/yearling-fillies-championship-class-yfc/24312/#competition24312",
+   "event_saved": true
+  }
+ ],
+ "extra": [
+  {
+   "horse_id": "12004",
+   "horse": "BEKANZHA WZA",
+   "event_id": "765",
+   "medal": "gold",
+   "count": 1
+  }
+ ]
+}
