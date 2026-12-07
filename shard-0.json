@@ -1,0 +1,22 @@
+{
+ "checked": 803,
+ "ok": 801,
+ "failed": [],
+ "missing": [],
+ "extra": [
+  {
+   "horse_id": "12739",
+   "horse": "SEHER AL JAMAL",
+   "event_id": "378",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "86317",
+   "horse": "DANA ALHERE",
+   "event_id": "829",
+   "medal": "bronze",
+   "count": 1
+  }
+ ]
+}
