@@ -5602,5 +5602,41 @@
   "event_name": "29th Qatar National AHS 2026",
   "event_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/",
   "start_date": "2026-12-04"
+ },
+ {
+  "detected_at": "2026-12-07T20:12:05+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "ADMIRAAL",
+  "horse_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/horses/admiraal/18851/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "29th Qatar National AHS 2026",
+  "event_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/",
+  "start_date": "2026-12-04"
+ },
+ {
+  "detected_at": "2026-12-07T20:12:05+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "FARIS AL NASIAT",
+  "horse_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/horses/faris-al-nasiat/87909/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "29th Qatar National AHS 2026",
+  "event_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/",
+  "start_date": "2026-12-04"
+ },
+ {
+  "detected_at": "2026-12-07T20:12:05+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "BAHI AL JAHAM",
+  "horse_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/horses/bahi-al-jaham/70024/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "29th Qatar National AHS 2026",
+  "event_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/",
+  "start_date": "2026-12-04"
  }
 ]
