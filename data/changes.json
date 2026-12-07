@@ -5422,5 +5422,41 @@
   "event_name": "11th Fujairah International AH Championship 2026",
   "event_url": "https://www.arabianessence.tv/events/11th-fujairah-international-ah-championship-2026/1175/",
   "start_date": "2026-12-04"
+ },
+ {
+  "detected_at": "2026-12-07T16:12:13+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "MARAM AL BAHYA",
+  "horse_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/horses/maram-al-bahya/101231/",
+  "championship": "Yearling Fillies Championship (Class YFC)",
+  "event_name": "29th Qatar National AHS 2026",
+  "event_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/",
+  "start_date": "2026-12-04"
+ },
+ {
+  "detected_at": "2026-12-07T16:12:13+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "NAYYLA AL JAZEEL",
+  "horse_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/horses/nayyla-al-jazeel/97193/",
+  "championship": "Yearling Fillies Championship (Class YFC)",
+  "event_name": "29th Qatar National AHS 2026",
+  "event_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/",
+  "start_date": "2026-12-04"
+ },
+ {
+  "detected_at": "2026-12-07T16:12:13+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "SHOMOOKH UMM ALUDHAM",
+  "horse_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/horses/shomookh-umm-aludham/97780/",
+  "championship": "Yearling Fillies Championship (Class YFC)",
+  "event_name": "29th Qatar National AHS 2026",
+  "event_url": "https://www.arabianessence.tv/events/29th-qatar-national-ahs-2026/1164/",
+  "start_date": "2026-12-04"
  }
 ]
