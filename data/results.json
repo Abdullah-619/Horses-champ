@@ -33003,9 +33003,12 @@
    "url": "https://www.arabianessence.tv/events/rawabi-palestine-arabians-show-2026/1098/"
   },
   "1099": {
-   "checked_at": "2026-10-08T06:14:28+00:00",
+   "checked_at": "2026-12-07T14:28:45+00:00",
    "end_date": "2026-06-21",
    "event_id": "1099",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/milan-international-cup-2026/1099/yearling-fillies-championship-class-yfc/24312/"
+   ],
    "location": "Via del Grifone 1",
    "name": "Milan International Cup 2026",
    "results": [
@@ -33017,7 +33020,7 @@
      "event_url": "https://www.arabianessence.tv/events/milan-international-cup-2026/1099/",
      "horse_name": "DANA AL HEIB",
      "horse_number": "6",
-     "horse_url": "https://www.arabianessence.tv/events/milan-international-cup-2026/1099/horses/dana-al-heib/107480/",
+     "horse_url": "https://www.arabianessence.tv/events/milan-international-cup-2026/1099/horses/dana-al-heib/106855/",
      "location": "Via del Grifone 1",
      "medal": "gold",
      "result": "Gold Champion",
@@ -292621,5 +292624,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-06T22:12:07+00:00"
+ "updated_at": "2026-12-07T14:28:45+00:00"
 }
