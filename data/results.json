@@ -54527,6 +54527,16 @@
    "start_date": "2026-10-28",
    "url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/"
   },
+  "1168": {
+   "checked_at": "2026-12-11T00:11:50+00:00",
+   "end_date": "2026-12-13",
+   "event_id": "1168",
+   "location": "Doha - Qatar",
+   "name": "3rd Al Rayyan National Peninsula Horse Show 2026",
+   "results": [],
+   "start_date": "2026-12-11",
+   "url": "https://www.arabianessence.tv/events/3rd-al-rayyan-national-peninsula-horse-show-2026/1168/"
+  },
   "1169": {
    "checked_at": "2026-11-27T20:12:53+00:00",
    "end_date": "2026-11-27",
@@ -292949,5 +292959,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-07T22:12:09+00:00"
+ "updated_at": "2026-12-11T00:11:56+00:00"
 }
