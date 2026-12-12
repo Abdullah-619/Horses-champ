@@ -57197,6 +57197,16 @@
    "start_date": "2018-06-23",
    "url": "https://www.arabianessence.tv/events/menton-mediterranean-and-arab-countries-arabian-horse-championship/118/"
   },
+  "1181": {
+   "checked_at": "2026-12-12T00:12:00+00:00",
+   "end_date": "2026-12-12",
+   "event_id": "1181",
+   "location": "Michalow Stadnina Koni",
+   "name": "Winter Arabian Horse Auction 2026",
+   "results": [],
+   "start_date": "2026-12-12",
+   "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2026/1181/"
+  },
   "119": {
    "checked_at": "2026-10-08T05:36:35+00:00",
    "end_date": "2018-07-08",
@@ -292959,5 +292969,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-11T00:11:56+00:00"
+ "updated_at": "2026-12-12T00:12:10+00:00"
 }
