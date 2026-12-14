@@ -1,0 +1,15 @@
+{
+ "checked": 802,
+ "ok": 801,
+ "failed": [],
+ "missing": [],
+ "extra": [
+  {
+   "horse_id": "13217",
+   "horse": "ANOOD AL NASSER",
+   "event_id": "696",
+   "medal": "platinum",
+   "count": 1
+  }
+ ]
+}
