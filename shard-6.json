@@ -1,0 +1,50 @@
+{
+ "checked": 803,
+ "ok": 798,
+ "failed": [],
+ "missing": [],
+ "extra": [
+  {
+   "horse_id": "10307",
+   "horse": "SUNDOWN KA",
+   "event_id": "729",
+   "medal": "platinum",
+   "count": 1
+  },
+  {
+   "horse_id": "108341",
+   "horse": "WEBISTA",
+   "event_id": "1119",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "38302",
+   "horse": "AJ SAROJ",
+   "event_id": "1044",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "79287",
+   "horse": "AH MAYASAH",
+   "event_id": "543",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "79287",
+   "horse": "AH MAYASAH",
+   "event_id": "744",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "81287",
+   "horse": "CBA ISKANDAR",
+   "event_id": "786",
+   "medal": "bronze",
+   "count": 1
+  }
+ ]
+}
