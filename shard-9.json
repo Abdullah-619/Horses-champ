@@ -1,0 +1,29 @@
+{
+ "checked": 802,
+ "ok": 799,
+ "failed": [],
+ "missing": [],
+ "extra": [
+  {
+   "horse_id": "26476",
+   "horse": "WADIAN OX",
+   "event_id": "194",
+   "medal": "bronze",
+   "count": 1
+  },
+  {
+   "horse_id": "85962",
+   "horse": "QD MAYA",
+   "event_id": "1044",
+   "medal": "bronze",
+   "count": 1
+  },
+  {
+   "horse_id": "87174",
+   "horse": "ZAYZOUM AL WAJBA",
+   "event_id": "841",
+   "medal": "silver",
+   "count": 1
+  }
+ ]
+}
