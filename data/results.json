@@ -14603,9 +14603,12 @@
    "url": "https://www.arabianessence.tv/events/14th-aho-breeders-championship-egypt-2025/1043/"
   },
   "1044": {
-   "checked_at": "2026-10-06T08:13:28+00:00",
+   "checked_at": "2026-12-14T16:29:46+00:00",
    "end_date": "2025-11-08",
    "event_id": "1044",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2025/1044/yearling-colts-championship-class-ycc/22599/"
+   ],
    "location": "Hail - Saudi Arabia",
    "name": "Hail International Arabian Horse Show 2025",
    "results": [
@@ -14881,7 +14884,7 @@
      "event_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2025/1044/",
      "horse_name": "EURO AL KHASHAB",
      "horse_number": "174",
-     "horse_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2025/1044/horses/euro-al-khashab/100328/",
+     "horse_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2025/1044/horses/euro-al-khashab/87529/",
      "location": "Hail - Saudi Arabia",
      "medal": "silver",
      "result": "Silver Champion",
@@ -17320,9 +17323,12 @@
    "url": "https://www.arabianessence.tv/events/15th-qatar-international-arabian-peninsula-horse-show-2026/1051/"
   },
   "1052": {
-   "checked_at": "2026-10-08T05:13:15+00:00",
+   "checked_at": "2026-12-14T16:30:03+00:00",
    "end_date": "2025-12-06",
    "event_id": "1052",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2025/1052/senior-mares-class-smc/22887/"
+   ],
    "location": "Old Doha Port",
    "name": "World Arabian Horse Championship Supreme 2025",
    "results": [
@@ -17604,7 +17610,7 @@
      "event_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2025/1052/",
      "horse_name": "MOZN AL BIDAYER",
      "horse_number": "55",
-     "horse_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2025/1052/horses/mozn-al-bidayer/90683/",
+     "horse_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2025/1052/horses/mozn-al-bidayer/410/",
      "location": "Old Doha Port",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -19811,10 +19817,11 @@
    "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2025/1060/"
   },
   "1061": {
-   "checked_at": "2026-11-16T06:31:55+00:00",
+   "checked_at": "2026-12-14T16:29:50+00:00",
    "end_date": "2025-12-13",
    "event_id": "1061",
    "extra_classes": [
+    "https://www.arabianessence.tv/events/the-8th-international-ahc-show-2025/1061/junior-colts-championship-class-jcc/22958/",
     "https://www.arabianessence.tv/events/the-8th-international-ahc-show-2025/1061/senior-stallions-championship-class-ssc/22960/"
    ],
    "location": "King Abdulaziz Arabian Horse Center",
@@ -20170,7 +20177,7 @@
      "event_url": "https://www.arabianessence.tv/events/the-8th-international-ahc-show-2025/1061/",
      "horse_name": "JALEEL AL KHOR",
      "horse_number": "629",
-     "horse_url": "https://www.arabianessence.tv/events/the-8th-international-ahc-show-2025/1061/horses/jaleel-al-khor/102080/",
+     "horse_url": "https://www.arabianessence.tv/events/the-8th-international-ahc-show-2025/1061/horses/jaleel-al-khor/69878/",
      "location": "King Abdulaziz Arabian Horse Center",
      "medal": "silver",
      "result": "Silver Champion",
@@ -26164,9 +26171,12 @@
    "url": "https://www.arabianessence.tv/events/xxxii-national-ahs-chile-2026/1074/"
   },
   "1075": {
-   "checked_at": "2026-10-06T08:12:30+00:00",
+   "checked_at": "2026-12-14T16:30:00+00:00",
    "end_date": "2026-04-03",
    "event_id": "1075",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/junior-colts-championship-class-jcc/23820/"
+   ],
    "location": "Al Mouj",
    "name": "GCAT Muscat 2026",
    "results": [
@@ -26320,9 +26330,9 @@
      "event_id": "1075",
      "event_name": "GCAT Muscat 2026",
      "event_url": "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/",
-     "horse_name": "EXPECTATIONS AL WAJBA",
+     "horse_name": "EXPECTATIONS ALWAJBA",
      "horse_number": "54",
-     "horse_url": "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/horses/expectations-al-wajba/85306/",
+     "horse_url": "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/horses/expectations-alwajba/85306/",
      "location": "Al Mouj",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -26376,7 +26386,7 @@
      "event_url": "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/",
      "horse_name": "SINAN AL BAHYA",
      "horse_number": "75",
-     "horse_url": "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/horses/sinan-al-bahya/102071/",
+     "horse_url": "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/horses/sinan-al-bahya/79891/",
      "location": "Al Mouj",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -26499,9 +26509,12 @@
    "url": "https://www.arabianessence.tv/events/gcat-muscat-2026/1075/"
   },
   "1076": {
-   "checked_at": "2026-10-06T08:12:24+00:00",
+   "checked_at": "2026-12-14T16:30:07+00:00",
    "end_date": "2026-04-26",
    "event_id": "1076",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/eahgc-bahrain-2026/1076/senior-stallions-championship-class-scc/24022/"
+   ],
    "location": "Rashid Equestrian & Horseracing Club",
    "name": "EAHGC Bahrain 2026",
    "results": [
@@ -26801,7 +26814,7 @@
      "event_url": "https://www.arabianessence.tv/events/eahgc-bahrain-2026/1076/",
      "horse_name": "AMS ALFAHAD",
      "horse_number": "102",
-     "horse_url": "https://www.arabianessence.tv/events/eahgc-bahrain-2026/1076/horses/ams-alfahad/105487/",
+     "horse_url": "https://www.arabianessence.tv/events/eahgc-bahrain-2026/1076/horses/ams-alfahad/38823/",
      "location": "Rashid Equestrian & Horseracing Club",
      "medal": "silver",
      "result": "Silver Champion",
@@ -54863,9 +54876,12 @@
    "url": "https://www.arabianessence.tv/events/3rd-al-rayyan-national-peninsula-horse-show-2026/1168/"
   },
   "1169": {
-   "checked_at": "2026-11-27T20:12:53+00:00",
+   "checked_at": "2026-12-14T16:29:58+00:00",
    "end_date": "2026-11-27",
    "event_id": "1169",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2026/1169/junior-colts-championship-class-jcc/25989/"
+   ],
    "location": "Grand Palais",
    "name": "World Arabian Horse Championship Supreme 2026",
    "results": [
@@ -55019,9 +55035,9 @@
      "event_id": "1169",
      "event_name": "World Arabian Horse Championship Supreme 2026",
      "event_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2026/1169/",
-     "horse_name": "EXPECTATIONS AL WAJBA",
+     "horse_name": "EXPECTATIONS ALWAJBA",
      "horse_number": "43",
-     "horse_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2026/1169/horses/expectations-al-wajba/85306/",
+     "horse_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2026/1169/horses/expectations-alwajba/85306/",
      "location": "Grand Palais",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -55075,7 +55091,7 @@
      "event_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2026/1169/",
      "horse_name": "SINAN AL BAHYA",
      "horse_number": "55",
-     "horse_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2026/1169/horses/sinan-al-bahya/102071/",
+     "horse_url": "https://www.arabianessence.tv/events/world-arabian-horse-championship-supreme-2026/1169/horses/sinan-al-bahya/79891/",
      "location": "Grand Palais",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -219075,9 +219091,12 @@
    "url": "https://www.arabianessence.tv/events/sharjah-arabian-horse-auction-2024/724/"
   },
   "725": {
-   "checked_at": "2026-10-06T08:19:07+00:00",
+   "checked_at": "2026-12-14T16:29:56+00:00",
    "end_date": "2024-02-11",
    "event_id": "725",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/kiahf-2024-arabian-peninsula-horse-show/725/senior-stallions-championship-class-ssc/16148/"
+   ],
    "location": "Katara Cultural Village",
    "name": "KIAHF 2024 - Arabian Peninsula Horse Show",
    "results": [
@@ -219393,9 +219412,9 @@
      "event_id": "725",
      "event_name": "KIAHF 2024 - Arabian Peninsula Horse Show",
      "event_url": "https://www.arabianessence.tv/events/kiahf-2024-arabian-peninsula-horse-show/725/",
-     "horse_name": "DHARI AL ZOBAIR",
+     "horse_name": "DHARI ALZOBAIR",
      "horse_number": "158",
-     "horse_url": "https://www.arabianessence.tv/events/kiahf-2024-arabian-peninsula-horse-show/725/horses/dhari-al-zobair/78050/",
+     "horse_url": "https://www.arabianessence.tv/events/kiahf-2024-arabian-peninsula-horse-show/725/horses/dhari-alzobair/62285/",
      "location": "Katara Cultural Village",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -266907,9 +266926,12 @@
    "url": "https://www.arabianessence.tv/events/alwakeel-stud-open-day-2025/891/"
   },
   "892": {
-   "checked_at": "2026-10-06T08:15:54+00:00",
+   "checked_at": "2026-12-14T16:30:05+00:00",
    "end_date": "2025-02-08",
    "event_id": "892",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/gcat-doha-2025/892/senior-mares-championship-class-smc/19927/"
+   ],
    "location": "Katara Cultural Village",
    "name": "GCAT Doha 2025",
    "results": [
@@ -267045,9 +267067,9 @@
      "event_id": "892",
      "event_name": "GCAT Doha 2025",
      "event_url": "https://www.arabianessence.tv/events/gcat-doha-2025/892/",
-     "horse_name": "EXPECTATIONS AL WAJBA",
+     "horse_name": "EXPECTATIONS ALWAJBA",
      "horse_number": "110",
-     "horse_url": "https://www.arabianessence.tv/events/gcat-doha-2025/892/horses/expectations-al-wajba/85306/",
+     "horse_url": "https://www.arabianessence.tv/events/gcat-doha-2025/892/horses/expectations-alwajba/85306/",
      "location": "Katara Cultural Village",
      "medal": "silver",
      "result": "Silver Champion",
@@ -267137,7 +267159,7 @@
      "event_url": "https://www.arabianessence.tv/events/gcat-doha-2025/892/",
      "horse_name": "MOZN AL BIDAYER",
      "horse_number": "211",
-     "horse_url": "https://www.arabianessence.tv/events/gcat-doha-2025/892/horses/mozn-al-bidayer/90683/",
+     "horse_url": "https://www.arabianessence.tv/events/gcat-doha-2025/892/horses/mozn-al-bidayer/410/",
      "location": "Katara Cultural Village",
      "medal": "gold",
      "result": "Gold Champion",
@@ -293294,5 +293316,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-13T20:12:14+00:00"
+ "updated_at": "2026-12-14T16:30:09+00:00"
 }
