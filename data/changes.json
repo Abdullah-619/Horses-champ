@@ -5854,5 +5854,41 @@
   "event_name": "3rd Al Rayyan National Peninsula Horse Show 2026",
   "event_url": "https://www.arabianessence.tv/events/3rd-al-rayyan-national-peninsula-horse-show-2026/1168/",
   "start_date": "2026-12-11"
+ },
+ {
+  "detected_at": "2026-12-17T10:12:20+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "NOUR AL DEN",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/nour-al-den/114100/",
+  "championship": "Futurity Colts Championship (Class FCC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
+ },
+ {
+  "detected_at": "2026-12-17T10:12:20+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "MUTANASEQ AL AYOUB",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/mutanaseq-al-ayoub/114108/",
+  "championship": "Futurity Colts Championship (Class FCC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
+ },
+ {
+  "detected_at": "2026-12-17T10:12:20+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "MAGROR",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/magror/107714/",
+  "championship": "Futurity Colts Championship (Class FCC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
  }
 ]
