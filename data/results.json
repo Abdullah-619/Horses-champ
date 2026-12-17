@@ -57549,7 +57549,7 @@
    "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2026/1181/"
   },
   "1184": {
-   "checked_at": "2026-12-17T10:12:20+00:00",
+   "checked_at": "2026-12-17T16:11:59+00:00",
    "end_date": "2026-12-19",
    "event_id": "1184",
    "location": "Al-Asayel Equestrian Center",
@@ -57600,6 +57600,54 @@
      "medal": "bronze",
      "result": "Bronze Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-colts-championship-class-fcc/26109/",
+     "start_date": "2026-12-17",
+     "videos": []
+    },
+    {
+     "championship": "Futurity Fillies Championship (Class FFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "DONAA BELLA PG",
+     "horse_number": "29",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/donaa-bella-pg/114127/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-fillies-championship-class-ffc/26110/",
+     "start_date": "2026-12-17",
+     "videos": []
+    },
+    {
+     "championship": "Futurity Fillies Championship (Class FFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "ANABELLA AL KHAIR",
+     "horse_number": "30",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/anabella-al-khair/114129/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-fillies-championship-class-ffc/26110/",
+     "start_date": "2026-12-17",
+     "videos": []
+    },
+    {
+     "championship": "Futurity Fillies Championship (Class FFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "JAFRAT AL HASSAN",
+     "horse_number": "44",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/jafrat-al-hassan/114148/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-fillies-championship-class-ffc/26110/",
      "start_date": "2026-12-17",
      "videos": []
     }
@@ -293375,5 +293423,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-17T10:12:33+00:00"
+ "updated_at": "2026-12-17T16:12:12+00:00"
 }
