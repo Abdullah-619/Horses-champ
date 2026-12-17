@@ -57549,7 +57549,7 @@
    "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2026/1181/"
   },
   "1184": {
-   "checked_at": "2026-12-17T16:11:59+00:00",
+   "checked_at": "2026-12-17T18:12:07+00:00",
    "end_date": "2026-12-19",
    "event_id": "1184",
    "location": "Al-Asayel Equestrian Center",
@@ -57569,7 +57569,9 @@
      "result": "Gold Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-colts-championship-class-fcc/26109/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107287"
+     ]
     },
     {
      "championship": "Futurity Colts Championship (Class FCC)",
@@ -57585,7 +57587,9 @@
      "result": "Silver Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-colts-championship-class-fcc/26109/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107287"
+     ]
     },
     {
      "championship": "Futurity Colts Championship (Class FCC)",
@@ -57601,7 +57605,9 @@
      "result": "Bronze Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-colts-championship-class-fcc/26109/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107287"
+     ]
     },
     {
      "championship": "Futurity Fillies Championship (Class FFC)",
@@ -57617,7 +57623,9 @@
      "result": "Gold Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-fillies-championship-class-ffc/26110/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107292"
+     ]
     },
     {
      "championship": "Futurity Fillies Championship (Class FFC)",
@@ -57633,7 +57641,9 @@
      "result": "Silver Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-fillies-championship-class-ffc/26110/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107292"
+     ]
     },
     {
      "championship": "Futurity Fillies Championship (Class FFC)",
@@ -57649,7 +57659,63 @@
      "result": "Bronze Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/futurity-fillies-championship-class-ffc/26110/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107292"
+     ]
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "ZUALFAGAR GW",
+     "horse_number": "97",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/zualfagar-gw/114236/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-colts-championship-class-ycc/26111/",
+     "start_date": "2026-12-17",
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107293"
+     ]
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "GHANDOR AL HABEB",
+     "horse_number": "104",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/ghandor-al-habeb/114243/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-colts-championship-class-ycc/26111/",
+     "start_date": "2026-12-17",
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107293"
+     ]
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "ERAJ AA",
+     "horse_number": "96",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/eraj-aa/109951/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-colts-championship-class-ycc/26111/",
+     "start_date": "2026-12-17",
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107293"
+     ]
     }
    ],
    "start_date": "2026-12-17",
@@ -293423,5 +293489,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-17T16:12:12+00:00"
+ "updated_at": "2026-12-17T18:12:18+00:00"
 }
