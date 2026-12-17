@@ -57548,6 +57548,16 @@
    "start_date": "2026-12-12",
    "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2026/1181/"
   },
+  "1184": {
+   "checked_at": "2026-12-17T02:12:24+00:00",
+   "end_date": "2026-12-19",
+   "event_id": "1184",
+   "location": "Al-Asayel Equestrian Center",
+   "name": "21st Palestine B International AH Show 2026",
+   "results": [],
+   "start_date": "2026-12-17",
+   "url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/"
+  },
   "119": {
    "checked_at": "2026-10-08T05:36:35+00:00",
    "end_date": "2018-07-08",
@@ -293316,5 +293326,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-14T16:30:09+00:00"
+ "updated_at": "2026-12-17T02:12:38+00:00"
 }
