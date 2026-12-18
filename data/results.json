@@ -57559,7 +57559,7 @@
    "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2026/1181/"
   },
   "1184": {
-   "checked_at": "2026-12-18T12:12:18+00:00",
+   "checked_at": "2026-12-18T18:12:25+00:00",
    "end_date": "2026-12-19",
    "event_id": "1184",
    "location": "Al-Asayel Equestrian Center",
@@ -57741,7 +57741,9 @@
      "result": "Gold Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-fillies-championship-class-yfc/26112/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107306"
+     ]
     },
     {
      "championship": "Yearling Fillies Championship (Class YFC)",
@@ -57757,7 +57759,9 @@
      "result": "Silver Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-fillies-championship-class-yfc/26112/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107306"
+     ]
     },
     {
      "championship": "Yearling Fillies Championship (Class YFC)",
@@ -57773,7 +57777,63 @@
      "result": "Bronze Champion",
      "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-fillies-championship-class-yfc/26112/",
      "start_date": "2026-12-17",
-     "videos": []
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107306"
+     ]
+    },
+    {
+     "championship": "Junior Fillies Championship (Class JFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "MDS REEMA",
+     "horse_number": "213",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/mds-reema/74433/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/junior-fillies-championship-class-jfc/26113/",
+     "start_date": "2026-12-17",
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107305"
+     ]
+    },
+    {
+     "championship": "Junior Fillies Championship (Class JFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "RAHAF AL KONOUZ",
+     "horse_number": "201",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/rahaf-al-konouz/102578/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/junior-fillies-championship-class-jfc/26113/",
+     "start_date": "2026-12-17",
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107305"
+     ]
+    },
+    {
+     "championship": "Junior Fillies Championship (Class JFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "F.S WARD AL DIRYAH",
+     "horse_number": "168",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/f-s-ward-al-diryah/114329/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/junior-fillies-championship-class-jfc/26113/",
+     "start_date": "2026-12-17",
+     "videos": [
+      "https://www.arabianessence.tv/watch/video/107305"
+     ]
     }
    ],
    "start_date": "2026-12-17",
@@ -293547,5 +293607,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-18T12:12:28+00:00"
+ "updated_at": "2026-12-18T18:12:36+00:00"
 }
