@@ -57193,6 +57193,16 @@
    "start_date": "2026-12-04",
    "url": "https://www.arabianessence.tv/events/11th-fujairah-international-ah-championship-2026/1175/"
   },
+  "1177": {
+   "checked_at": "2026-12-18T00:12:24+00:00",
+   "end_date": "2026-12-20",
+   "event_id": "1177",
+   "location": "Sur - Oman",
+   "name": "Al Rubatiya National Arabian Horse Show 2026",
+   "results": [],
+   "start_date": "2026-12-18",
+   "url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/"
+  },
   "1178": {
    "checked_at": "2026-11-21T23:09:43+00:00",
    "end_date": "2026-11-21",
@@ -293489,5 +293499,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-17T18:12:18+00:00"
+ "updated_at": "2026-12-18T00:12:48+00:00"
 }
