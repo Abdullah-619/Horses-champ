@@ -57559,7 +57559,7 @@
    "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2026/1181/"
   },
   "1184": {
-   "checked_at": "2026-12-17T18:12:07+00:00",
+   "checked_at": "2026-12-18T12:12:18+00:00",
    "end_date": "2026-12-19",
    "event_id": "1184",
    "location": "Al-Asayel Equestrian Center",
@@ -57726,6 +57726,54 @@
      "videos": [
       "https://www.arabianessence.tv/watch/video/107293"
      ]
+    },
+    {
+     "championship": "Yearling Fillies Championship (Class YFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "NESMAT AL ASAYEL",
+     "horse_number": "111",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/nesmat-al-asayel/114247/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-fillies-championship-class-yfc/26112/",
+     "start_date": "2026-12-17",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Fillies Championship (Class YFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "AMIRA CG",
+     "horse_number": "146",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/amira-cg/114293/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-fillies-championship-class-yfc/26112/",
+     "start_date": "2026-12-17",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Fillies Championship (Class YFC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "MAYSAM AA",
+     "horse_number": "145",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/maysam-aa/96255/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/yearling-fillies-championship-class-yfc/26112/",
+     "start_date": "2026-12-17",
+     "videos": []
     }
    ],
    "start_date": "2026-12-17",
@@ -293499,5 +293547,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-18T00:12:48+00:00"
+ "updated_at": "2026-12-18T12:12:28+00:00"
 }
