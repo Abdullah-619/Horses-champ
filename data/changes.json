@@ -6286,5 +6286,77 @@
   "event_name": "Al Rubatiya National Arabian Horse Show 2026",
   "event_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/",
   "start_date": "2026-12-18"
+ },
+ {
+  "detected_at": "2026-12-19T18:12:31+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "BALQEES BT FARID",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/balqees-bt-farid/114417/",
+  "championship": "Senior Mares Championship (Class SMC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
+ },
+ {
+  "detected_at": "2026-12-19T18:12:31+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "FEVER TAT JANA",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/fever-tat-jana/114177/",
+  "championship": "Senior Mares Championship (Class SMC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
+ },
+ {
+  "detected_at": "2026-12-19T18:12:31+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "SQ JULIYA",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/sq-juliya/20120/",
+  "championship": "Senior Mares Championship (Class SMC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
+ },
+ {
+  "detected_at": "2026-12-19T18:12:31+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "D KAHEEL",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/d-kaheel/102087/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
+ },
+ {
+  "detected_at": "2026-12-19T18:12:31+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "MONEER KH",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/moneer-kh/99654/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
+ },
+ {
+  "detected_at": "2026-12-19T18:12:31+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "GHAITH AL AWAEL",
+  "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/ghaith-al-awael/108899/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "21st Palestine B International AH Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+  "start_date": "2026-12-17"
  }
 ]
