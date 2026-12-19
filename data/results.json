@@ -57559,7 +57559,7 @@
    "url": "https://www.arabianessence.tv/events/winter-arabian-horse-auction-2026/1181/"
   },
   "1184": {
-   "checked_at": "2026-12-18T18:12:25+00:00",
+   "checked_at": "2026-12-19T10:12:46+00:00",
    "end_date": "2026-12-19",
    "event_id": "1184",
    "location": "Al-Asayel Equestrian Center",
@@ -57834,6 +57834,54 @@
      "videos": [
       "https://www.arabianessence.tv/watch/video/107305"
      ]
+    },
+    {
+     "championship": "Junior Colts Championship (Class JCC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "GHAITH AL JALAL",
+     "horse_number": "237",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/ghaith-al-jalal/81484/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/junior-colts-championship-class-jcc/26114/",
+     "start_date": "2026-12-17",
+     "videos": []
+    },
+    {
+     "championship": "Junior Colts Championship (Class JCC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "MAHRAN AL SALEH",
+     "horse_number": "217",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/mahran-al-saleh/99444/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/junior-colts-championship-class-jcc/26114/",
+     "start_date": "2026-12-17",
+     "videos": []
+    },
+    {
+     "championship": "Junior Colts Championship (Class JCC)",
+     "end_date": "2026-12-19",
+     "event_id": "1184",
+     "event_name": "21st Palestine B International AH Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/",
+     "horse_name": "E.A RAWAF",
+     "horse_number": "218",
+     "horse_url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/horses/e-a-rawaf/81733/",
+     "location": "Al-Asayel Equestrian Center",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/junior-colts-championship-class-jcc/26114/",
+     "start_date": "2026-12-17",
+     "videos": []
     }
    ],
    "start_date": "2026-12-17",
@@ -293607,5 +293655,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-18T18:12:36+00:00"
+ "updated_at": "2026-12-19T10:12:56+00:00"
 }
