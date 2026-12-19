@@ -6250,5 +6250,41 @@
   "event_name": "Al Rubatiya National Arabian Horse Show 2026",
   "event_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/",
   "start_date": "2026-12-18"
+ },
+ {
+  "detected_at": "2026-12-19T15:52:23+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "TOKYO PPJ",
+  "horse_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/horses/tokyo-ppj/42583/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "Al Rubatiya National Arabian Horse Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/",
+  "start_date": "2026-12-18"
+ },
+ {
+  "detected_at": "2026-12-19T15:52:23+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "RASHEEQ AL E'ZZ",
+  "horse_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/horses/rasheeq-al-e-zz/59865/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "Al Rubatiya National Arabian Horse Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/",
+  "start_date": "2026-12-18"
+ },
+ {
+  "detected_at": "2026-12-19T15:52:23+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "SADAN AL MUAWD",
+  "horse_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/horses/sadan-al-muawd/48571/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "Al Rubatiya National Arabian Horse Show 2026",
+  "event_url": "https://www.arabianessence.tv/events/al-rubatiya-national-arabian-horse-show-2026/1177/",
+  "start_date": "2026-12-18"
  }
 ]
