@@ -57193,6 +57193,16 @@
    "start_date": "2026-12-04",
    "url": "https://www.arabianessence.tv/events/11th-fujairah-international-ah-championship-2026/1175/"
   },
+  "1176": {
+   "checked_at": "2026-12-20T00:12:11+00:00",
+   "end_date": "2026-12-23",
+   "event_id": "1176",
+   "location": "Outdoor Arena - Qatar Equestrian Federation",
+   "name": "6th Doha International Arabian Horse Show 2026",
+   "results": [],
+   "start_date": "2026-12-20",
+   "url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/"
+  },
   "1177": {
    "checked_at": "2026-12-19T22:12:41+00:00",
    "end_date": "2026-12-19",
@@ -294082,5 +294092,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-19T22:12:49+00:00"
+ "updated_at": "2026-12-20T00:12:22+00:00"
 }
