@@ -1,0 +1,169 @@
+{
+ "checked": 805,
+ "ok": 796,
+ "failed": [],
+ "missing": [
+  {
+   "horse_id": "10307",
+   "horse": "SUNDOWN KA",
+   "medal": "gold",
+   "event_id": "1059",
+   "event_name": "KPAHS Kuwait Purebred AH Festival 2026",
+   "championship": "Senior Stallions Championship (Class SSC)",
+   "url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/senior-stallions-championship-class-ssc/23346/#competition23346",
+   "event_saved": true
+  },
+  {
+   "horse_id": "81239",
+   "horse": "MONSERAT",
+   "medal": "gold",
+   "event_id": "1033",
+   "event_name": "Sabhan AHS 2025 - C National",
+   "championship": "Junior Fillies Championship (Class JFC)",
+   "url": "https://www.arabianessence.tv/events/sabhan-ahs-2025-c-national/1033/junior-fillies-championship-class-jfc/23044/#competition23044",
+   "event_saved": true
+  }
+ ],
+ "extra": [
+  {
+   "horse_id": "102759",
+   "horse": "MHS WASM",
+   "event_id": "1057",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "102759",
+   "horse": "MHS WASM",
+   "event_id": "1059",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "102759",
+   "horse": "MHS WASM",
+   "event_id": "1167",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "10307",
+   "horse": "SUNDOWN KA",
+   "event_id": "729",
+   "medal": "platinum",
+   "count": 1
+  },
+  {
+   "horse_id": "108936",
+   "horse": "ELR SOLO SY",
+   "event_id": "1111",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "12004",
+   "horse": "BEKANZHA WZA",
+   "event_id": "765",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "618",
+   "horse": "EKS ALIHANDRO",
+   "event_id": "696",
+   "medal": "platinum",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "1091",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "354",
+   "medal": "bronze",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "375",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "485",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "598",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "623",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "627",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "660",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "680",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "73343",
+   "horse": "EL DRACO RA",
+   "event_id": "997",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "79287",
+   "horse": "AH MAYASAH",
+   "event_id": "543",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "79287",
+   "horse": "AH MAYASAH",
+   "event_id": "744",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "81287",
+   "horse": "CBA ISKANDAR",
+   "event_id": "786",
+   "medal": "bronze",
+   "count": 1
+  }
+ ]
+}
