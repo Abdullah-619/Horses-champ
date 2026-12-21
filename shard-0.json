@@ -1,0 +1,36 @@
+{
+ "checked": 806,
+ "ok": 803,
+ "failed": [],
+ "missing": [],
+ "extra": [
+  {
+   "horse_id": "74117",
+   "horse": "HARIRYAH AL NASSER",
+   "event_id": "689",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "85962",
+   "horse": "QD MAYA",
+   "event_id": "1044",
+   "medal": "bronze",
+   "count": 1
+  },
+  {
+   "horse_id": "99156",
+   "horse": "NOUR A N",
+   "event_id": "1028",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "99156",
+   "horse": "NOUR A N",
+   "event_id": "1167",
+   "medal": "bronze",
+   "count": 1
+  }
+ ]
+}
