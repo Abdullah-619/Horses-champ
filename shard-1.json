@@ -1,0 +1,77 @@
+{
+ "checked": 805,
+ "ok": 799,
+ "failed": [],
+ "missing": [
+  {
+   "horse_id": "59389",
+   "horse": "MHS WASM",
+   "medal": "silver",
+   "event_id": "1167",
+   "event_name": "Hail International Arabian Horse Show 2026",
+   "championship": "Senior Stallions Championship (Class SSC)",
+   "url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/senior-stallions-championship-class-ssc/25720/#competition25720",
+   "event_saved": true
+  },
+  {
+   "horse_id": "59389",
+   "horse": "MHS WASM",
+   "medal": "silver",
+   "event_id": "1057",
+   "event_name": "Athal Arabian Horse Show 2026",
+   "championship": "Senior Stallions Championship (Class SCC)",
+   "url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/senior-stallions-championship-class-scc/23578/#competition23578",
+   "event_saved": true
+  },
+  {
+   "horse_id": "59389",
+   "horse": "MHS WASM",
+   "medal": "silver",
+   "event_id": "1059",
+   "event_name": "KPAHS Kuwait Purebred AH Festival 2026",
+   "championship": "Senior Stallions Championship (Class SSC)",
+   "url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/senior-stallions-championship-class-ssc/23346/#competition23346",
+   "event_saved": true
+  },
+  {
+   "horse_id": "67719",
+   "horse": "RK MISTIKA",
+   "medal": "silver",
+   "event_id": "1057",
+   "event_name": "Athal Arabian Horse Show 2026",
+   "championship": "Junior Fillies Championship (Class JFC)",
+   "url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/junior-fillies-championship-class-jfc/23575/#competition23575",
+   "event_saved": true
+  }
+ ],
+ "extra": [
+  {
+   "horse_id": "100480",
+   "horse": "ALMARA K.A",
+   "event_id": "1037",
+   "medal": "bronze",
+   "count": 1
+  },
+  {
+   "horse_id": "102809",
+   "horse": "RK MISTIKA",
+   "event_id": "1057",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "17527",
+   "horse": "SINGAAR GHARNATAH",
+   "event_id": "113",
+   "medal": "bronze",
+   "count": 1
+  },
+  {
+   "horse_id": "87174",
+   "horse": "ZAYZOUM AL WAJBA",
+   "event_id": "841",
+   "medal": "silver",
+   "count": 1
+  }
+ ]
+}
