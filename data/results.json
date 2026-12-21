@@ -10851,9 +10851,12 @@
    "url": "https://www.arabianessence.tv/events/kee-2025-kuwait-egyptian-event/1032/"
   },
   "1033": {
-   "checked_at": "2026-10-06T08:13:07+00:00",
+   "checked_at": "2026-12-21T11:28:17+00:00",
    "end_date": "2025-12-12",
    "event_id": "1033",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/sabhan-ahs-2025-c-national/1033/junior-fillies-championship-class-jfc/23044/"
+   ],
    "location": "Kuwait Riding Center",
    "name": "Sabhan AHS 2025 - C National",
    "results": [
@@ -11081,7 +11084,7 @@
      "event_url": "https://www.arabianessence.tv/events/sabhan-ahs-2025-c-national/1033/",
      "horse_name": "MONSERAT",
      "horse_number": "132",
-     "horse_url": "https://www.arabianessence.tv/events/sabhan-ahs-2025-c-national/1033/horses/monserat/102802/",
+     "horse_url": "https://www.arabianessence.tv/events/sabhan-ahs-2025-c-national/1033/horses/monserat/81239/",
      "location": "Kuwait Riding Center",
      "medal": "gold",
      "result": "Gold Champion",
@@ -18802,9 +18805,14 @@
    "url": "https://www.arabianessence.tv/events/jericho-b-international-ah-show-2025/1056/"
   },
   "1057": {
-   "checked_at": "2026-10-06T08:12:46+00:00",
+   "checked_at": "2026-12-21T11:28:00+00:00",
    "end_date": "2026-01-31",
    "event_id": "1057",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/junior-colts-championship-class-jcc/23576/",
+    "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/junior-fillies-championship-class-jfc/23575/",
+    "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/senior-stallions-championship-class-scc/23578/"
+   ],
    "location": "Bait Al Arab, ARABIAN HORSE CENTER",
    "name": "Athal Arabian Horse Show 2026",
    "results": [
@@ -18942,7 +18950,7 @@
      "event_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/",
      "horse_name": "RK MISTIKA",
      "horse_number": "122",
-     "horse_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/horses/rk-mistika/102809/",
+     "horse_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/horses/rk-mistika/67719/",
      "location": "Bait Al Arab, ARABIAN HORSE CENTER",
      "medal": "silver",
      "result": "Silver Champion",
@@ -18978,7 +18986,7 @@
      "event_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/",
      "horse_name": "SULTAN ALKHAIL",
      "horse_number": "161",
-     "horse_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/horses/sultan-alkhail/100979/",
+     "horse_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/horses/sultan-alkhail/77195/",
      "location": "Bait Al Arab, ARABIAN HORSE CENTER",
      "medal": "gold",
      "result": "Gold Champion",
@@ -19104,7 +19112,7 @@
      "event_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/",
      "horse_name": "MHS WASM",
      "horse_number": "200",
-     "horse_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/horses/mhs-wasm/102759/",
+     "horse_url": "https://www.arabianessence.tv/events/athal-arabian-horse-show-2026/1057/horses/mhs-wasm/59389/",
      "location": "Bait Al Arab, ARABIAN HORSE CENTER",
      "medal": "silver",
      "result": "Silver Champion",
@@ -19472,9 +19480,12 @@
    "url": "https://www.arabianessence.tv/events/7th-sharjah-kalba-arabian-horse-festival-2025/1058/"
   },
   "1059": {
-   "checked_at": "2026-10-06T08:12:53+00:00",
+   "checked_at": "2026-12-21T11:28:03+00:00",
    "end_date": "2026-01-10",
    "event_id": "1059",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/senior-stallions-championship-class-ssc/23346/"
+   ],
    "location": "Bait Al Arab, ARABIAN HORSE CENTER",
    "name": "KPAHS Kuwait Purebred AH Festival 2026",
    "results": [
@@ -19754,9 +19765,9 @@
      "event_id": "1059",
      "event_name": "KPAHS Kuwait Purebred AH Festival 2026",
      "event_url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/",
-     "horse_name": "SUNDOWN K.A",
+     "horse_name": "SUNDOWN K.A.",
      "horse_number": "197",
-     "horse_url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/horses/sundown-k-a/101949/",
+     "horse_url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/horses/sundown-k-a/10307/",
      "location": "Bait Al Arab, ARABIAN HORSE CENTER",
      "medal": "gold",
      "result": "Gold Champion",
@@ -19774,7 +19785,7 @@
      "event_url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/",
      "horse_name": "MHS WASM",
      "horse_number": "179",
-     "horse_url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/horses/mhs-wasm/102759/",
+     "horse_url": "https://www.arabianessence.tv/events/kpahs-kuwait-purebred-ah-festival-2026/1059/horses/mhs-wasm/59389/",
      "location": "Bait Al Arab, ARABIAN HORSE CENTER",
      "medal": "silver",
      "result": "Silver Champion",
@@ -30815,9 +30826,12 @@
    "url": "https://www.arabianessence.tv/events/eahgc-china-2026/1090/"
   },
   "1091": {
-   "checked_at": "2026-11-09T12:19:19+00:00",
+   "checked_at": "2026-12-21T11:28:19+00:00",
    "end_date": "2026-11-08",
    "event_id": "1091",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/eahgc-italy-2026/1091/senior-stallions-championship-class-ssc/25784/"
+   ],
    "location": "Fieracavalli",
    "name": "EAHGC Italy 2026",
    "results": [
@@ -31099,7 +31113,7 @@
      "event_url": "https://www.arabianessence.tv/events/eahgc-italy-2026/1091/",
      "horse_name": "EL DRACO RA",
      "horse_number": "87",
-     "horse_url": "https://www.arabianessence.tv/events/eahgc-italy-2026/1091/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/eahgc-italy-2026/1091/horses/el-draco-ra/44007/",
      "location": "Fieracavalli",
      "medal": "gold",
      "result": "Gold Champion",
@@ -54206,9 +54220,12 @@
    "url": "https://www.arabianessence.tv/events/bahrain-national-championship-2026/1166/"
   },
   "1167": {
-   "checked_at": "2026-11-02T07:38:23+00:00",
+   "checked_at": "2026-12-21T11:27:55+00:00",
    "end_date": "2026-10-31",
    "event_id": "1167",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/senior-stallions-championship-class-ssc/25720/"
+   ],
    "location": "Hail - Saudi Arabia",
    "name": "Hail International Arabian Horse Show 2026",
    "results": [
@@ -54364,7 +54381,7 @@
      "event_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/",
      "horse_name": "NOUR A N",
      "horse_number": "80",
-     "horse_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/horses/nour-a-n/99156/",
+     "horse_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/horses/nour-a-n/85309/",
      "location": "Hail - Saudi Arabia",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -54508,7 +54525,7 @@
      "event_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/",
      "horse_name": "MHS WASM",
      "horse_number": "239",
-     "horse_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/horses/mhs-wasm/102759/",
+     "horse_url": "https://www.arabianessence.tv/events/hail-international-arabian-horse-show-2026/1167/horses/mhs-wasm/59389/",
      "location": "Hail - Saudi Arabia",
      "medal": "silver",
      "result": "Silver Champion",
@@ -55753,9 +55770,12 @@
    "url": "https://www.arabianessence.tv/events/2018-austrian-national-and-international-show/117/"
   },
   "1170": {
-   "checked_at": "2026-11-08T19:38:47+00:00",
+   "checked_at": "2026-12-21T11:28:06+00:00",
    "end_date": "2026-11-08",
    "event_id": "1170",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/arabian-dream-2026-international-festival/1170/junior-fillies-championship-class-jfc/25762/"
+   ],
    "location": "Fieracavalli",
    "name": "Arabian Dream 2026 - International Festival",
    "results": [
@@ -55857,7 +55877,7 @@
      "event_url": "https://www.arabianessence.tv/events/arabian-dream-2026-international-festival/1170/",
      "horse_name": "PAVALA RA",
      "horse_number": "21",
-     "horse_url": "https://www.arabianessence.tv/events/arabian-dream-2026-international-festival/1170/horses/pavala-ra/107468/",
+     "horse_url": "https://www.arabianessence.tv/events/arabian-dream-2026-international-festival/1170/horses/pavala-ra/100026/",
      "location": "Fieracavalli",
      "medal": "gold",
      "result": "Gold Champion",
@@ -123333,9 +123353,12 @@
    "url": "https://www.arabianessence.tv/events/arabian-horse-weekend-2021-international/353/"
   },
   "354": {
-   "checked_at": "2026-10-08T05:28:37+00:00",
+   "checked_at": "2026-12-21T11:28:46+00:00",
    "end_date": "2021-07-25",
    "event_id": "354",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/montefalco-arabian-summer-festival-2021/354/yearling-colts-championship-class-20/7874/"
+   ],
    "location": "Le Lame Horses Sporting Club - Località Polzella",
    "name": "Montefalco Arabian Summer Festival 2021",
    "results": [
@@ -123563,7 +123586,7 @@
      "event_url": "https://www.arabianessence.tv/events/montefalco-arabian-summer-festival-2021/354/",
      "horse_name": "EL DRACO RA",
      "horse_number": "19",
-     "horse_url": "https://www.arabianessence.tv/events/montefalco-arabian-summer-festival-2021/354/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/montefalco-arabian-summer-festival-2021/354/horses/el-draco-ra/44007/",
      "location": "Le Lame Horses Sporting Club - Località Polzella",
      "medal": "bronze",
      "result": "Bronze Champion",
@@ -129347,9 +129370,12 @@
    "url": "https://www.arabianessence.tv/events/dubai-stud-auction-2021/374/"
   },
   "375": {
-   "checked_at": "2026-10-08T05:27:47+00:00",
+   "checked_at": "2026-12-21T11:28:43+00:00",
    "end_date": "2021-11-14",
    "event_id": "375",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/european-championship-2021-verona/375/yearling-colts-championship-class-ycc/8864/"
+   ],
    "location": "viale del lavoro 8",
    "name": "European Championship 2021 - VERONA",
    "results": [
@@ -129649,7 +129675,7 @@
      "event_url": "https://www.arabianessence.tv/events/european-championship-2021-verona/375/",
      "horse_name": "EL DRACO RA",
      "horse_number": "49",
-     "horse_url": "https://www.arabianessence.tv/events/european-championship-2021-verona/375/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/european-championship-2021-verona/375/horses/el-draco-ra/44007/",
      "location": "viale del lavoro 8",
      "medal": "silver",
      "result": "Silver Champion",
@@ -156301,9 +156327,12 @@
    "url": "https://www.arabianessence.tv/events/2022-pride-of-poland-polish-national-arabian-horse-show/484/"
   },
   "485": {
-   "checked_at": "2026-10-08T05:24:38+00:00",
+   "checked_at": "2026-12-21T11:28:40+00:00",
    "end_date": "2022-08-21",
    "event_id": "485",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/prague-2022-intercup/485/european-cup-junior-males-class-ecjm/10760/"
+   ],
    "location": "Prague-Velká Chuchle Racecourse",
    "name": "Prague 2022 - Intercup",
    "results": [
@@ -156675,7 +156704,7 @@
      "event_url": "https://www.arabianessence.tv/events/prague-2022-intercup/485/",
      "horse_name": "EL DRACO RA",
      "horse_number": "48",
-     "horse_url": "https://www.arabianessence.tv/events/prague-2022-intercup/485/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/prague-2022-intercup/485/horses/el-draco-ra/44007/",
      "location": "Prague-Velká Chuchle Racecourse",
      "medal": "gold",
      "result": "Gold Champion",
@@ -188682,9 +188711,12 @@
    "url": "https://www.arabianessence.tv/events/national-final-of-breeding-competitions-vichy-2023/597/"
   },
   "598": {
-   "checked_at": "2026-10-08T05:21:21+00:00",
+   "checked_at": "2026-12-21T11:28:37+00:00",
    "end_date": "2023-05-07",
    "event_id": "598",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/l-arte-del-cavallo-2023/598/junior-colts-championship-class-jcc/13038/"
+   ],
    "location": "Parco La Versiliana",
    "name": "L'Arte del Cavallo 2023",
    "results": [
@@ -188966,7 +188998,7 @@
      "event_url": "https://www.arabianessence.tv/events/l-arte-del-cavallo-2023/598/",
      "horse_name": "EL DRACO RA",
      "horse_number": "30",
-     "horse_url": "https://www.arabianessence.tv/events/l-arte-del-cavallo-2023/598/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/l-arte-del-cavallo-2023/598/horses/el-draco-ra/44007/",
      "location": "Parco La Versiliana",
      "medal": "silver",
      "result": "Silver Champion",
@@ -195588,9 +195620,12 @@
    "url": "https://www.arabianessence.tv/events/european-championship-of-egyptian-a-h-vichy-2023/622/"
   },
   "623": {
-   "checked_at": "2026-10-08T05:20:34+00:00",
+   "checked_at": "2026-12-21T11:28:31+00:00",
    "end_date": "2023-08-13",
    "event_id": "623",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/2023-pride-of-poland-polish-national-arabian-horse-show/623/junior-colts-championship-class-jcc/14346/"
+   ],
    "location": "Wygoda 3",
    "name": "2023 PRIDE OF POLAND - Polish National Arabian Horse Show",
    "results": [
@@ -195764,7 +195799,7 @@
      "event_url": "https://www.arabianessence.tv/events/2023-pride-of-poland-polish-national-arabian-horse-show/623/",
      "horse_name": "EL DRACO RA",
      "horse_number": "64",
-     "horse_url": "https://www.arabianessence.tv/events/2023-pride-of-poland-polish-national-arabian-horse-show/623/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/2023-pride-of-poland-polish-national-arabian-horse-show/623/horses/el-draco-ra/44007/",
      "location": "Wygoda 3",
      "medal": "gold",
      "result": "Gold Champion",
@@ -196711,9 +196746,12 @@
    "url": "https://www.arabianessence.tv/events/milan-straight-egyptian-2023/626/"
   },
   "627": {
-   "checked_at": "2026-10-08T05:20:55+00:00",
+   "checked_at": "2026-12-21T11:28:34+00:00",
    "end_date": "2023-07-02",
    "event_id": "627",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/montefalco-in-tour-2023/627/junior-colts-championship-class-jcc/13791/"
+   ],
    "location": "Arezzo Equestrian Center",
    "name": "Montefalco in Tour 2023",
    "results": [
@@ -196905,7 +196943,7 @@
      "event_url": "https://www.arabianessence.tv/events/montefalco-in-tour-2023/627/",
      "horse_name": "EL DRACO RA",
      "horse_number": "33",
-     "horse_url": "https://www.arabianessence.tv/events/montefalco-in-tour-2023/627/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/montefalco-in-tour-2023/627/horses/el-draco-ra/44007/",
      "location": "Arezzo Equestrian Center",
      "medal": "silver",
      "result": "Silver Champion",
@@ -202971,9 +203009,12 @@
    "url": "https://www.arabianessence.tv/events/2016-straight-egyptian-world-championship/66/"
   },
   "660": {
-   "checked_at": "2026-10-08T05:20:24+00:00",
+   "checked_at": "2026-12-21T11:28:28+00:00",
    "end_date": "2023-08-20",
    "event_id": "660",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/prague-2023-intercup/660/european-cup-junior-colts-class-ecjc/14412/"
+   ],
    "location": "Prague-Velká Chuchle Racecourse",
    "name": "Prague 2023 - Intercup",
    "results": [
@@ -203345,7 +203386,7 @@
      "event_url": "https://www.arabianessence.tv/events/prague-2023-intercup/660/",
      "horse_name": "EL DRACO RA",
      "horse_number": "47",
-     "horse_url": "https://www.arabianessence.tv/events/prague-2023-intercup/660/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/prague-2023-intercup/660/horses/el-draco-ra/44007/",
      "location": "Prague-Velká Chuchle Racecourse",
      "medal": "gold",
      "result": "Gold Champion",
@@ -207102,9 +207143,12 @@
    "url": "https://www.arabianessence.tv/events/paestum-2016-italian-nationals/68/"
   },
   "680": {
-   "checked_at": "2026-10-08T05:19:51+00:00",
+   "checked_at": "2026-12-21T11:28:25+00:00",
    "end_date": "2023-10-29",
    "event_id": "680",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/european-championship-2023/680/junior-colts-championship-class-jcc/15148/"
+   ],
    "location": "BORGO LA CACCIA",
    "name": "European Championship 2023",
    "results": [
@@ -207454,7 +207498,7 @@
      "event_url": "https://www.arabianessence.tv/events/european-championship-2023/680/",
      "horse_name": "EL DRACO RA",
      "horse_number": "47",
-     "horse_url": "https://www.arabianessence.tv/events/european-championship-2023/680/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/european-championship-2023/680/horses/el-draco-ra/44007/",
      "location": "BORGO LA CACCIA",
      "medal": "gold",
      "result": "Gold Champion",
@@ -293141,9 +293185,12 @@
    "url": "https://www.arabianessence.tv/events/azez-international-arabian-horse-show-2025/995/"
   },
   "997": {
-   "checked_at": "2026-10-06T08:14:31+00:00",
+   "checked_at": "2026-12-21T11:28:22+00:00",
    "end_date": "2025-08-10",
    "event_id": "997",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/pride-of-poland-2025-polish-national-arabian-horse-show/997/senior-stallions-championship-class-ssc/21521/"
+   ],
    "location": "Wygoda 3",
    "name": "PRIDE OF POLAND 2025 - Polish National Arabian Horse Show",
    "results": [
@@ -293425,7 +293472,7 @@
      "event_url": "https://www.arabianessence.tv/events/pride-of-poland-2025-polish-national-arabian-horse-show/997/",
      "horse_name": "EL DRACO RA",
      "horse_number": "102",
-     "horse_url": "https://www.arabianessence.tv/events/pride-of-poland-2025-polish-national-arabian-horse-show/997/horses/el-draco-ra/73343/",
+     "horse_url": "https://www.arabianessence.tv/events/pride-of-poland-2025-polish-national-arabian-horse-show/997/horses/el-draco-ra/44007/",
      "location": "Wygoda 3",
      "medal": "gold",
      "result": "Gold Champion",
@@ -294092,5 +294139,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-20T00:12:22+00:00"
+ "updated_at": "2026-12-21T11:28:46+00:00"
 }
