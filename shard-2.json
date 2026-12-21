@@ -1,0 +1,40 @@
+{
+ "checked": 805,
+ "ok": 801,
+ "failed": [],
+ "missing": [
+  {
+   "horse_id": "100026",
+   "horse": "PAVALA RA",
+   "medal": "gold",
+   "event_id": "1170",
+   "event_name": "Arabian Dream 2026 - International Festival",
+   "championship": "Junior Fillies Championship (Class JFC)",
+   "url": "https://www.arabianessence.tv/events/arabian-dream-2026-international-festival/1170/junior-fillies-championship-class-jfc/25762/#competition25762",
+   "event_saved": true
+  }
+ ],
+ "extra": [
+  {
+   "horse_id": "101949",
+   "horse": "SUNDOWN K.A",
+   "event_id": "1059",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "12739",
+   "horse": "SEHER AL JAMAL",
+   "event_id": "378",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "63650",
+   "horse": "FANNAN AL HEIB MA",
+   "event_id": "803",
+   "medal": "gold",
+   "count": 1
+  }
+ ]
+}
