@@ -1,0 +1,137 @@
+{
+ "checked": 805,
+ "ok": 800,
+ "failed": [],
+ "missing": [
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "gold",
+   "event_id": "1091",
+   "event_name": "EAHGC Italy 2026",
+   "championship": "Senior Stallions Championship (Class SSC)",
+   "url": "https://www.arabianessence.tv/events/eahgc-italy-2026/1091/senior-stallions-championship-class-ssc/25784/#competition25784",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "gold",
+   "event_id": "997",
+   "event_name": "PRIDE OF POLAND 2025 - Polish National Arabian Horse Show",
+   "championship": "Senior Stallions Championship (Class SSC)",
+   "url": "https://www.arabianessence.tv/events/pride-of-poland-2025-polish-national-arabian-horse-show/997/senior-stallions-championship-class-ssc/21521/#competition21521",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "gold",
+   "event_id": "680",
+   "event_name": "European Championship 2023",
+   "championship": "Junior Colts Championship (Class JCC)",
+   "url": "https://www.arabianessence.tv/events/european-championship-2023/680/junior-colts-championship-class-jcc/15148/#competition15148",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "gold",
+   "event_id": "660",
+   "event_name": "Prague 2023 - Intercup",
+   "championship": "European Cup Junior Colts (Class ECJC)",
+   "url": "https://www.arabianessence.tv/events/prague-2023-intercup/660/european-cup-junior-colts-class-ecjc/14412/#competition14412",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "gold",
+   "event_id": "623",
+   "event_name": "2023 PRIDE OF POLAND - Polish National Arabian Horse Show",
+   "championship": "Junior Colts Championship (Class JCC)",
+   "url": "https://www.arabianessence.tv/events/2023-pride-of-poland-polish-national-arabian-horse-show/623/junior-colts-championship-class-jcc/14346/#competition14346",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "silver",
+   "event_id": "627",
+   "event_name": "Montefalco in Tour 2023",
+   "championship": "Junior Colts Championship (Class JCC)",
+   "url": "https://www.arabianessence.tv/events/montefalco-in-tour-2023/627/junior-colts-championship-class-jcc/13791/#competition13791",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "silver",
+   "event_id": "598",
+   "event_name": "L'Arte del Cavallo 2023",
+   "championship": "Junior Colts Championship (Class JCC)",
+   "url": "https://www.arabianessence.tv/events/l-arte-del-cavallo-2023/598/junior-colts-championship-class-jcc/13038/#competition13038",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "gold",
+   "event_id": "485",
+   "event_name": "Prague 2022 - Intercup",
+   "championship": "European Cup Junior Males (Class ECJM)",
+   "url": "https://www.arabianessence.tv/events/prague-2022-intercup/485/european-cup-junior-males-class-ecjm/10760/#competition10760",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "silver",
+   "event_id": "375",
+   "event_name": "European Championship 2021 - VERONA",
+   "championship": "Yearling Colts Championship (Class YCC)",
+   "url": "https://www.arabianessence.tv/events/european-championship-2021-verona/375/yearling-colts-championship-class-ycc/8864/#competition8864",
+   "event_saved": true
+  },
+  {
+   "horse_id": "44007",
+   "horse": "EL DRAGO RA",
+   "medal": "bronze",
+   "event_id": "354",
+   "event_name": "Montefalco Arabian Summer Festival 2021",
+   "championship": "Yearling Colts Championship (Class 20)",
+   "url": "https://www.arabianessence.tv/events/montefalco-arabian-summer-festival-2021/354/yearling-colts-championship-class-20/7874/#competition7874",
+   "event_saved": true
+  }
+ ],
+ "extra": [
+  {
+   "horse_id": "102802",
+   "horse": "MONSERAT",
+   "event_id": "1033",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "108341",
+   "horse": "WEBISTA",
+   "event_id": "1119",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "109030",
+   "horse": "JOSEPH'S VIOLETTA",
+   "event_id": "1122",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "26476",
+   "horse": "WADIAN OX",
+   "event_id": "194",
+   "medal": "bronze",
+   "count": 1
+  }
+ ]
+}
