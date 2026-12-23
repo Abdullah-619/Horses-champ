@@ -57214,12 +57214,109 @@
    "url": "https://www.arabianessence.tv/events/11th-fujairah-international-ah-championship-2026/1175/"
   },
   "1176": {
-   "checked_at": "2026-12-20T00:12:11+00:00",
+   "checked_at": "2026-12-23T14:12:28+00:00",
    "end_date": "2026-12-23",
    "event_id": "1176",
    "location": "Outdoor Arena - Qatar Equestrian Federation",
    "name": "6th Doha International Arabian Horse Show 2026",
-   "results": [],
+   "results": [
+    {
+     "championship": "Yearling Fillies Championship (Class YFC)",
+     "end_date": "2026-12-23",
+     "event_id": "1176",
+     "event_name": "6th Doha International Arabian Horse Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/",
+     "horse_name": "SIBERIA AL THAMER",
+     "horse_number": "19",
+     "horse_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/horses/siberia-al-thamer/104424/",
+     "location": "Outdoor Arena - Qatar Equestrian Federation",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/yearling-fillies-championship-class-yfc/26124/",
+     "start_date": "2026-12-20",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Fillies Championship (Class YFC)",
+     "end_date": "2026-12-23",
+     "event_id": "1176",
+     "event_name": "6th Doha International Arabian Horse Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/",
+     "horse_name": "ZEMANY AL THAMER",
+     "horse_number": "4",
+     "horse_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/horses/zemany-al-thamer/113300/",
+     "location": "Outdoor Arena - Qatar Equestrian Federation",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/yearling-fillies-championship-class-yfc/26124/",
+     "start_date": "2026-12-20",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Fillies Championship (Class YFC)",
+     "end_date": "2026-12-23",
+     "event_id": "1176",
+     "event_name": "6th Doha International Arabian Horse Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/",
+     "horse_name": "TAYMAA QM",
+     "horse_number": "45",
+     "horse_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/horses/taymaa-qm/112898/",
+     "location": "Outdoor Arena - Qatar Equestrian Federation",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/yearling-fillies-championship-class-yfc/26124/",
+     "start_date": "2026-12-20",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-23",
+     "event_id": "1176",
+     "event_name": "6th Doha International Arabian Horse Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/",
+     "horse_name": "KAWIL AV",
+     "horse_number": "114",
+     "horse_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/horses/kawil-av/107230/",
+     "location": "Outdoor Arena - Qatar Equestrian Federation",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/yearling-colts-championship-class-ycc/26125/",
+     "start_date": "2026-12-20",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-23",
+     "event_id": "1176",
+     "event_name": "6th Doha International Arabian Horse Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/",
+     "horse_name": "MT LAMAN",
+     "horse_number": "103",
+     "horse_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/horses/mt-laman/103727/",
+     "location": "Outdoor Arena - Qatar Equestrian Federation",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/yearling-colts-championship-class-ycc/26125/",
+     "start_date": "2026-12-20",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-23",
+     "event_id": "1176",
+     "event_name": "6th Doha International Arabian Horse Show 2026",
+     "event_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/",
+     "horse_name": "SAYER AL BAHYA",
+     "horse_number": "145",
+     "horse_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/horses/sayer-al-bahya/101259/",
+     "location": "Outdoor Arena - Qatar Equestrian Federation",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/yearling-colts-championship-class-ycc/26125/",
+     "start_date": "2026-12-20",
+     "videos": []
+    }
+   ],
    "start_date": "2026-12-20",
    "url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/"
   },
@@ -294139,5 +294236,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-21T11:28:46+00:00"
+ "updated_at": "2026-12-23T14:12:40+00:00"
 }
