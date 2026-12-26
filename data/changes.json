@@ -6754,5 +6754,41 @@
   "event_name": "15th AHO Breeders' Championship Egypt 2026",
   "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
   "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T18:12:24+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "HASEEB DOURA",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/haseeb-doura/75374/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T18:12:24+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "HAMD AL TARZY",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/hamd-al-tarzy/48183/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T18:12:24+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "AL MORTAGAB OMAR",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/al-mortagab-omar/71257/",
+  "championship": "Senior Stallions Championship (Class SSC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
  }
 ]
