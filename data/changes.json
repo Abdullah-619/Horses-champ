@@ -6574,5 +6574,113 @@
   "event_name": "6th Doha International Arabian Horse Show 2026",
   "event_url": "https://www.arabianessence.tv/events/6th-doha-international-arabian-horse-show-2026/1176/",
   "start_date": "2026-12-20"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "KAMRAYA AL TARZY",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/kamraya-al-tarzy/114607/",
+  "championship": "Yearling Fillies Championship (Class YFC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "KAYAN RABAB",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/kayan-rabab/114661/",
+  "championship": "Yearling Fillies Championship (Class YFC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "BAYROUT AL GAMMAL",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/bayrout-al-gammal/114737/",
+  "championship": "Yearling Fillies Championship (Class YFC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "MONALIZA RABAB",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/monaliza-rabab/64926/",
+  "championship": "Junior Fillies Championship (Class JFC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "NAYLA AL MIRAGE",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/nayla-al-mirage/114723/",
+  "championship": "Junior Fillies Championship (Class JFC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "TAYA AAL HAWADY",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/taya-aal-hawady/98286/",
+  "championship": "Junior Fillies Championship (Class JFC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "gold",
+  "horse_name": "NAWADER RABAB",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/nawader-rabab/63306/",
+  "championship": "Senior Mares Championship (Class SMC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "silver",
+  "horse_name": "MARYA AL AZAB",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/marya-al-azab/16278/",
+  "championship": "Senior Mares Championship (Class SMC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
+ },
+ {
+  "detected_at": "2026-12-26T14:12:41+00:00",
+  "type": "new",
+  "previous_horse": "",
+  "medal": "bronze",
+  "horse_name": "SALMA KHAYRAT",
+  "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/salma-khayrat/41828/",
+  "championship": "Senior Mares Championship (Class SMC)",
+  "event_name": "15th AHO Breeders' Championship Egypt 2026",
+  "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+  "start_date": "2026-12-24"
  }
 ]
