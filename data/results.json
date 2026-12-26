@@ -58670,7 +58670,7 @@
    "url": "https://www.arabianessence.tv/events/21st-palestine-b-international-ah-show-2026/1184/"
   },
   "1187": {
-   "checked_at": "2026-12-26T14:12:41+00:00",
+   "checked_at": "2026-12-26T16:12:32+00:00",
    "end_date": "2026-12-26",
    "event_id": "1187",
    "location": "Rabab Stud",
@@ -58817,6 +58817,102 @@
      "medal": "bronze",
      "result": "Bronze Champion",
      "source": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/senior-mares-championship-class-smc/26146/",
+     "start_date": "2026-12-24",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-26",
+     "event_id": "1187",
+     "event_name": "15th AHO Breeders' Championship Egypt 2026",
+     "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+     "horse_name": "QASOURA EL MOEZ",
+     "horse_number": "116",
+     "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/qasoura-el-moez/114680/",
+     "location": "Rabab Stud",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/yearling-colts-championship-class-ycc/26147/",
+     "start_date": "2026-12-24",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-26",
+     "event_id": "1187",
+     "event_name": "15th AHO Breeders' Championship Egypt 2026",
+     "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+     "horse_name": "AL HELW DORRA",
+     "horse_number": "122",
+     "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/al-helw-dorra/114689/",
+     "location": "Rabab Stud",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/yearling-colts-championship-class-ycc/26147/",
+     "start_date": "2026-12-24",
+     "videos": []
+    },
+    {
+     "championship": "Yearling Colts Championship (Class YCC)",
+     "end_date": "2026-12-26",
+     "event_id": "1187",
+     "event_name": "15th AHO Breeders' Championship Egypt 2026",
+     "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+     "horse_name": "MARWAN AL MIRAGE",
+     "horse_number": "142",
+     "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/marwan-al-mirage/114704/",
+     "location": "Rabab Stud",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/yearling-colts-championship-class-ycc/26147/",
+     "start_date": "2026-12-24",
+     "videos": []
+    },
+    {
+     "championship": "Junior Colts Championship (Class JCC)",
+     "end_date": "2026-12-26",
+     "event_id": "1187",
+     "event_name": "15th AHO Breeders' Championship Egypt 2026",
+     "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+     "horse_name": "BADER EGA",
+     "horse_number": "153",
+     "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/bader-ega/114726/",
+     "location": "Rabab Stud",
+     "medal": "gold",
+     "result": "Gold Champion",
+     "source": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/junior-colts-championship-class-jcc/26148/",
+     "start_date": "2026-12-24",
+     "videos": []
+    },
+    {
+     "championship": "Junior Colts Championship (Class JCC)",
+     "end_date": "2026-12-26",
+     "event_id": "1187",
+     "event_name": "15th AHO Breeders' Championship Egypt 2026",
+     "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+     "horse_name": "MERSAL RABAB",
+     "horse_number": "157",
+     "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/mersal-rabab/75366/",
+     "location": "Rabab Stud",
+     "medal": "silver",
+     "result": "Silver Champion",
+     "source": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/junior-colts-championship-class-jcc/26148/",
+     "start_date": "2026-12-24",
+     "videos": []
+    },
+    {
+     "championship": "Junior Colts Championship (Class JCC)",
+     "end_date": "2026-12-26",
+     "event_id": "1187",
+     "event_name": "15th AHO Breeders' Championship Egypt 2026",
+     "event_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/",
+     "horse_name": "NAGM AL YASSER",
+     "horse_number": "159",
+     "horse_url": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/horses/nagm-al-yasser/114727/",
+     "location": "Rabab Stud",
+     "medal": "bronze",
+     "result": "Bronze Champion",
+     "source": "https://www.arabianessence.tv/events/15th-aho-breeders-championship-egypt-2026/1187/junior-colts-championship-class-jcc/26148/",
      "start_date": "2026-12-24",
      "videos": []
     }
@@ -294619,5 +294715,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-26T14:12:54+00:00"
+ "updated_at": "2026-12-26T16:12:43+00:00"
 }
