@@ -8514,9 +8514,12 @@
    "url": "https://www.arabianessence.tv/events/dubai-stud-auction-2025/1027/"
   },
   "1028": {
-   "checked_at": "2026-10-06T08:13:35+00:00",
+   "checked_at": "2026-12-28T12:41:33+00:00",
    "end_date": "2025-10-25",
    "event_id": "1028",
+   "extra_classes": [
+    "https://www.arabianessence.tv/events/the-arabian-horse-show-for-local-breeders-2025/1028/yearling-fillies-championship-class-yfc/22401/"
+   ],
    "location": "Mortajaz Sporting Center",
    "name": "The Arabian Horse Show For Local Breeders 2025",
    "results": [
@@ -8636,7 +8639,7 @@
      "event_url": "https://www.arabianessence.tv/events/the-arabian-horse-show-for-local-breeders-2025/1028/",
      "horse_name": "NOUR A N",
      "horse_number": "124",
-     "horse_url": "https://www.arabianessence.tv/events/the-arabian-horse-show-for-local-breeders-2025/1028/horses/nour-a-n/99156/",
+     "horse_url": "https://www.arabianessence.tv/events/the-arabian-horse-show-for-local-breeders-2025/1028/horses/nour-a-n/85309/",
      "location": "Mortajaz Sporting Center",
      "medal": "gold",
      "result": "Gold Champion",
@@ -294799,5 +294802,5 @@
    "url": "https://www.arabianessence.tv/events/al-asayel-1st-championship-for-egyptian-ah-2025/999/"
   }
  },
- "updated_at": "2026-12-26T22:12:51+00:00"
+ "updated_at": "2026-12-28T12:41:33+00:00"
 }
