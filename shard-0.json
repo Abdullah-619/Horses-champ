@@ -1,0 +1,29 @@
+{
+ "checked": 807,
+ "ok": 804,
+ "failed": [],
+ "missing": [],
+ "extra": [
+  {
+   "horse_id": "63650",
+   "horse": "FANNAN AL HEIB MA",
+   "event_id": "803",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "87174",
+   "horse": "ZAYZOUM AL WAJBA",
+   "event_id": "841",
+   "medal": "silver",
+   "count": 1
+  },
+  {
+   "horse_id": "99156",
+   "horse": "NOUR A N",
+   "event_id": "1028",
+   "medal": "gold",
+   "count": 1
+  }
+ ]
+}
