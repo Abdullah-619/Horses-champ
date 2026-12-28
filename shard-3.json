@@ -1,0 +1,36 @@
+{
+ "checked": 806,
+ "ok": 802,
+ "failed": [],
+ "missing": [],
+ "extra": [
+  {
+   "horse_id": "10307",
+   "horse": "SUNDOWN KA",
+   "event_id": "729",
+   "medal": "platinum",
+   "count": 1
+  },
+  {
+   "horse_id": "108936",
+   "horse": "ELR SOLO SY",
+   "event_id": "1111",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "38302",
+   "horse": "AJ SAROJ",
+   "event_id": "1044",
+   "medal": "gold",
+   "count": 1
+  },
+  {
+   "horse_id": "57814",
+   "horse": "E.S. MEYZAN",
+   "event_id": "864",
+   "medal": "silver",
+   "count": 1
+  }
+ ]
+}
